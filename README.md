@@ -3,7 +3,7 @@
 Técnico em Desenvolvimento de Sistemas, de São Vicente - SP, em busca de oportunidade em TI.
 
 🔗 [Meu portfólio](https://cauetorres.github.io/Meu-portf-lio---Teste/)
-💼 [Meu LinkedIn](COLE-AQUI-O-LINK)
+💼 [Meu LinkedIn](https://www.linkedin.com/in/cau%C3%AA-martins-torres-29147b216/)
 
 ## 🎓 Formação
 - **Técnico em Desenvolvimento de Sistemas**, Etec Dra. Ruth Cardoso (concluído em 2026)
