@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:064e3b,100:0f766e&height=160&text=Cau%C3%AA%20Torres&fontSize=52&fontColor=ffffff&desc=T%C3%A9cnico%20em%20Desenvolvimento%20de%20Sistemas&descSize=18&descAlignY=72&fontAlignY=42" alt="Cauê Torres, Técnico em Desenvolvimento de Sistemas" width="100%"/>
 
 <a href="https://cauetorres.github.io/Meu-portf-lio---Teste/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-acessar-10b981?style=for-the-badge" alt="Portfólio"/></a>
-<a href="COLE-AQUI-O-LINK-DO-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/cau%C3%AA-martins-torres-29147b216/"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 
 </div>
 
