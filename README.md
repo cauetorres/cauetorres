@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou o Cauê Martins Torres 👋
 
-<!--
-**cauetorres/cauetorres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico em Desenvolvimento de Sistemas, de São Vicente - SP, em busca de oportunidade em TI.
 
-Here are some ideas to get you started:
+🔗 [Meu portfólio](https://cauetorres.github.io/Meu-portf-lio---Teste/)
+💼 [Meu LinkedIn](COLE-AQUI-O-LINK)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Formação
+- **Técnico em Desenvolvimento de Sistemas**, Etec Dra. Ruth Cardoso (concluído em 2026)
+
+## 📜 Cursos concluídos
+- Nome do curso, instituição (ano)
+
+## 🛠️ Tecnologias
+HTML • CSS • JavaScript • SQL (MySQL)
+
+## 🚀 Meus projetos
+
+- 🔗 [Meu portfólio](https://cauetorres.github.io/Meu-portf-lio---Teste/)
+- 📱 [Projeto Android](https://cauetorres.github.io/projeto-android/index.html)
+- 👏 [Botões de Elogio (StackBlitz)](https://stackblitz.com/~/github.com/cauetorres/MMRev10713-Bot-es_Elogio)
+- 📚 [ArquiBooks: sistema de biblioteca escolar](https://github.com/cauetorres/arquibooks)
