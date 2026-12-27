@@ -8,9 +8,6 @@ Técnico em Desenvolvimento de Sistemas, de São Vicente - SP, em busca de oport
 ## 🎓 Formação
 - **Técnico em Desenvolvimento de Sistemas**, Etec Dra. Ruth Cardoso (concluído em 2026)
 
-## 📜 Cursos concluídos
-- Nome do curso, instituição (ano)
-
 ## 🛠️ Tecnologias
 HTML • CSS • JavaScript • SQL (MySQL)
 
